@@ -54,18 +54,6 @@
 ### 🔄 التحديثات
 - **صفحة "البحث عن تحديث"** تقارن الإصدار الحالي بآخر Release على GitHub، وتعرض وصف التحديث وزر التحميل.
 
----
-
-## 📸 لقطات الشاشة
-
-| الريموت الكلاسيكي | LG Magic | القنوات | الإعدادات |
-|:---:|:---:|:---:|:---:|
-| ![Classic](docs/screenshots/classic.png) | ![LG Magic](docs/screenshots/lg_magic.png) | ![Channels](docs/screenshots/channels.png) | ![Settings](docs/screenshots/settings.png) |
-
-> ضع الصور في المجلد `docs/screenshots/` بهذه الأسماء، أو عدّل المسارات.
-
----
-
 ## 📋 المتطلبات
 
 **على التلفزيون:**
